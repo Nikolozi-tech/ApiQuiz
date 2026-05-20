@@ -5,7 +5,7 @@ using StudentManagementAPI.Services;
 namespace StudentManagementAPI.Controllers;
 
 [ApiController]
-[Route("api/[controller]")]
+[Route("api/student")]
 public class StudentController : ControllerBase
 {
     private readonly IStudentService _studentService;
