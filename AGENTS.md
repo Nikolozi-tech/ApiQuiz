@@ -63,6 +63,6 @@ dotnet ef database update
 
 ```bash
 cd /workspace/StudentManagementAPI
-dotnet build          # Build
-dotnet build --warnaserrors  # Lint-like check (treat warnings as errors)
+dotnet build              # Build
+dotnet build /warnaserror # Lint-like check (treat warnings as errors)
 ```
