@@ -1,0 +1,22 @@
+@StudentManagementAPI_HostAddress = http://localhost:5158
+
+GET {{StudentManagementAPI_HostAddress}}/api/student
+Accept: application/json
+
+###
+
+GET {{StudentManagementAPI_HostAddress}}/api/student/1
+Accept: application/json
+
+###
+
+POST {{StudentManagementAPI_HostAddress}}/api/student
+Content-Type: application/json
+
+{
+  "name": "Jane Doe",
+  "age": 20,
+  "email": "jane.doe@example.com"
+}
+
+###
